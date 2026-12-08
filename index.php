@@ -1,78 +1,971 @@
-<!DOCTYPE html>
-<html lang="en">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" class="no-js">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hideora | Leather Identifier, Patina Predictor &amp; Leather Guides</title>
-<meta name="description" content="Hideora is an independent leather guide with a leather grade identifier, a patina predictor, and guides to leather grades and leather patina.">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://hideora.com/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Hideora">
-<meta property="og:title" content="Hideora | Leather Identifier, Patina Predictor &amp; Leather Guides"><meta property="og:description" content="Hideora is an independent leather guide with a leather grade identifier, a patina predictor, and guides to leather grades and leather patina.">
-<meta property="og:url" content="https://hideora.com/"><meta property="og:image" content="https://images.unsplash.com/photo-1778882990678-93b17cb7d3de?auto=format&fit=crop&w=1200&q=75">
-<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#2A1A14">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 3c6 4 12 4 15 3-1 10 1 17-3 23-3 5-8 7-12 8-4-1-9-3-12-8-4-6-2-13-3-23 3 1 9 1 15-3z' fill='%238B4A2B'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;600;800&family=Mukta+Mahee:wght@400;600&family=Ingrid+Darling&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
-<script>document.documentElement.classList.add("js")</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Hideora", "url": "https://hideora.com", "email": "hello@hideora.com", "telephone": "+1-888-777-5845", "address": {"@type": "PostalAddress", "streetAddress": "181 Mercer Street", "addressLocality": "New York", "addressRegion": "NY", "postalCode": "10012", "addressCountry": "US"}}, {"@type": "WebSite", "name": "Hideora", "url": "https://hideora.com"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best grade of leather for a handbag?", "acceptedAnswer": {"@type": "Answer", "text": "Full-grain leather keeps the whole outer surface of the hide, so it is the strongest and ages most beautifully. Top-grain is lightly sanded for a smoother, more uniform look. Both make excellent bags; corrected and bonded leathers wear out faster."}}, {"@type": "Question", "name": "What does genuine leather mean?", "acceptedAnswer": {"@type": "Answer", "text": "It simply means the material is real leather, but in practice it is often used for lower layers of the hide with an applied finish. It is not a mark of top quality."}}, {"@type": "Question", "name": "Is vegetable-tanned leather better?", "acceptedAnswer": {"@type": "Answer", "text": "Vegetable tanning uses plant tannins and takes weeks. The leather is firm, smells rich and develops a deep patina. Chrome tanning is faster, softer and more water resistant. Each suits different bags."}}, {"@type": "Question", "name": "Can I speed up patina?", "acceptedAnswer": {"@type": "Answer", "text": "Gentle, regular handling and daylight build patina naturally. Many owners simply use the bag every day. Avoid harsh sun for long periods, heat and oils, which can darken leather unevenly."}}]}]}</script>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="cache-control" content="max-age=3600">
+
+    <title>Contact - Support</title>
+
+    <link rel="stylesheet" href="css/kTa00i9n5NV8.html" type="text/css">
+    <link rel="stylesheet" type="text/css" href="_families%253Dsf%20pro%252Cv1_7csf%20pro%20icons%252Cv1html.html">
+ <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2DMKRPGVF0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2DMKRPGVF0');
+</script>
+
+<script async src="https://analytics.gettrackdata.one/js/pa-lAPncCfVw1ez-w4iy_WiO.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
 </head>
-<body class="">
-<a class="skip" href="#main">Skip to content</a><div id="prog" aria-hidden="true"></div>
-<header class="ho-hd"><div class="ho-w ho-hd-in"><a class="logo" href="./" aria-label="Hideora home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c6 4 12 4 15 3-1 10 1 17-3 23-3 5-8 7-12 8-4-1-9-3-12-8-4-6-2-13-3-23 3 1 9 1 15-3z" fill="#8B4A2B"/><path class="st" d="M20 8c4 3 8 3 10 3-1 7 0 12-2 16-2 3-5 5-8 5.5-3-.5-6-2.5-8-5.5-2-4-1-9-2-16 2 0 6 0 10-3z" fill="none" stroke="#C8A15A" stroke-width="1.3" stroke-dasharray="2 2"/></svg><span>Hideora</span></a><nav id="nav" aria-label="Main navigation"><ul><li><a href="./" aria-current="page">Tannery</a></li><li><a href="leather-grades-guide.html">Leather grades</a></li><li><a href="leather-patina-guide.html">Patina</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav><a class="ho-hbtn" href="#grade">Identify leather</a><button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button></div></header>
-<main id="main">
 
-<section class="ho-hero"><div class="ho-w ho-hero-g"><div class="ho-hero-v"><figure class="ho-ph ho-p1"><img src="https://images.unsplash.com/photo-1657603498362-6188f4bcbf75?auto=format&fit=crop&w=440&h=560&q=75" alt="a brown leather bag" width="440" height="560" fetchpriority="high"></figure><figure class="ho-ph ho-p2"><img src="https://images.unsplash.com/photo-1778882990678-93b17cb7d3de?auto=format&fit=crop&w=260&h=260&q=75" alt="rich brown leather with natural grain" width="260" height="260" fetchpriority="high"></figure><div class="ho-tag" aria-hidden="true"><span>full<br>grain</span></div><svg class="ho-stitch" viewBox="0 0 400 20" aria-hidden="true"><path d="M0 10H400" stroke="#C8A15A" stroke-width="3" stroke-dasharray="10 8"/></svg></div><div class="ho-hero-t"><p class="ho-k">The independent leather guide</p><h1>Know the <em>hide</em>,<br>love the bag.</h1><p class="ho-id ho-hs">beauty in the grain</p><p class="ho-lead">Hideora is an independent guide to the leather behind fine handbags. Identify a leather grade from a few simple clues, predict how its patina will develop, and learn how hides become the bags we carry for decades.</p>
-<div class="ho-hero-a"><a class="ho-btn" href="#grade">Identify leather</a><a class="ho-btn ho-btn-o" href="#patina">Predict patina</a></div></div></div></section>
+<script>
+ 
+  window.SUPPORT_PHONE = {
+    display: "+1(888) 225-1295",   
+    tel:     "+18882251295"        
+  };
+</script>
 
-<section class="ho-tick" aria-label="Leather words"><div class="mq"><div>full-grain &#10022; top-grain &#10022; vegetable-tanned &#10022; burnished edge &#10022; saddle stitch &#10022; patina &#10022; hand-cut &#10022; aniline &#10022; full-grain &#10022; top-grain &#10022; vegetable-tanned &#10022; burnished edge &#10022; saddle stitch &#10022; patina &#10022; hand-cut &#10022; aniline</div></div></section>
 
-<section class="ho-s ho-lad"><div class="ho-w ho-lad-g"><div><p class="ho-k">The grade ladder</p><h2 class="rv">From the top of the hide down</h2><p class="ho-p">A hide is thick enough to split into layers. The outer layer, with its tight natural grain, makes the finest leather. The further down, and the more it is sanded or reconstituted, the less it wears.</p></div><ol class="ho-ladder stg"><li class="rv" style="--w:95%"><b>Full-grain</b><span>The complete outer layer, natural marks and all. Strongest and ages best.</span><i></i></li><li class="rv" style="--w:80%"><b>Top-grain</b><span>Lightly sanded for evenness. Smooth, refined and still durable.</span><i></i></li><li class="rv" style="--w:55%"><b>Corrected grain</b><span>Heavily sanded and embossed with an artificial grain.</span><i></i></li><li class="rv" style="--w:40%"><b>Split leather</b><span>From the lower layers of the hide, often coated or made into suede.</span><i></i></li><li class="rv" style="--w:15%"><b>Bonded leather</b><span>Leather scraps glued together. Peels and cracks quickly.</span><i></i></li></ol></div></section>
+<style>
 
-<section class="ho-s ho-gt" id="grade"><div class="ho-w"><div class="ho-sh"><p class="ho-k">Tool 01</p><h2 class="rv">Leather identifier</h2><p class="ho-p">Look at the bag in daylight, check an unfinished edge and give the surface a gentle press. Answer four questions and we suggest the most likely leather.</p></div>
-<div class="ho-gt-g"><div class="ho-card"><p class="ho-lb">Surface grain and pores</p><div class="ho-seg" id="gt-g"><button type="button" data-v="2" class="on">Varied, natural marks</button><button type="button" data-v="1">Even, fine pores</button><button type="button" data-v="0">Perfectly uniform pattern</button><button type="button" data-v="3">Fuzzy or velvety</button></div>
-<p class="ho-lb">Raw edge, if visible</p><div class="ho-seg" id="gt-e"><button type="button" data-v="2" class="on">Dense, fibrous</button><button type="button" data-v="1">Painted smooth</button><button type="button" data-v="0">Layers or fabric backing</button></div>
-<p class="ho-lb">Press with a thumb</p><div class="ho-seg" id="gt-p"><button type="button" data-v="2" class="on">Fine wrinkles, then relaxes</button><button type="button" data-v="1">Barely changes</button><button type="button" data-v="0">Feels plasticky</button></div>
-<p class="ho-lb">After a few years</p><div class="ho-seg" id="gt-a"><button type="button" data-v="2" class="on">Richer and glossier</button><button type="button" data-v="1">Much the same</button><button type="button" data-v="0">Peeling or cracking</button></div></div>
-<div class="ho-gt-o" aria-live="polite"><div class="ho-sw" id="gt-sw" aria-hidden="true"></div><p class="ho-id">most likely</p><h3 id="gt-n"></h3><p id="gt-d"></p><div class="ho-q"><span>Quality</span><div><i id="gt-q"></i></div></div><p class="ho-note" id="gt-x"></p></div></div></div></section>
 
-<section class="ho-s ho-tan"><div class="ho-w"><div class="ho-sh ho-c"><p class="ho-k">Two ways to tan</p><h2 class="rv">Vegetable or chrome?</h2></div><div class="ho-tan-g stg"><div class="rv ho-tc"><figure class="ho-ph"><img src="https://images.unsplash.com/photo-1777916691742-b03d6ecc3963?auto=format&fit=crop&w=520&h=280&q=75" alt="traditional tanneries with dye pits" width="520" height="280" loading="lazy"></figure><h3>Vegetable-tanned</h3><ul><li>Tanned slowly with bark and plant tannins</li><li>Firm, earthy scent, holds its shape</li><li>Develops a deep, honeyed patina</li><li>Marks with water and scratches</li></ul></div><div class="rv ho-tc ho-tc2"><figure class="ho-ph"><img src="https://images.unsplash.com/photo-1793311024006-56e3a007b172?auto=format&fit=crop&w=520&h=280&q=75" alt="two men processing wet hides" width="520" height="280" loading="lazy"></figure><h3>Chrome-tanned</h3><ul><li>Tanned quickly with mineral salts</li><li>Soft, supple and colourfast</li><li>More water and stain resistant</li><li>Changes little over time</li></ul></div></div></div></section>
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 99999;
+}
 
-<section class="ho-s ho-pt" id="patina"><div class="ho-w ho-pt-g"><div><p class="ho-k ho-k2">Tool 02</p><h2 class="rv">Patina predictor</h2><p class="ho-p">Patina is the soft sheen and deepening colour that leather gains with use. Tell us about the leather and how you will carry it, and we show how it may change over three years.</p>
-<p class="ho-lb">Tanning</p><div class="ho-seg" id="pt-t"><button type="button" data-v="veg" class="on">Vegetable-tanned</button><button type="button" data-v="chrome">Chrome-tanned</button></div>
-<p class="ho-lb">Starting colour</p><div class="ho-sws" id="pt-c"><button type="button" data-c="#D9B28A" class="on" aria-label="Natural tan" style="--s:#D9B28A"></button><button type="button" data-c="#B86B3A" aria-label="Cognac" style="--s:#B86B3A"></button><button type="button" data-c="#7A4A2E" aria-label="Chestnut" style="--s:#7A4A2E"></button><button type="button" data-c="#2A1A14" aria-label="Black" style="--s:#2A1A14"></button></div>
-<label class="ho-lb" for="pt-u">Days carried each week <b id="pt-uv">5</b></label><input type="range" id="pt-u" min="0" max="7" value="5" class="ho-rng"><label class="ho-lb" for="pt-s">Daylight exposure <b id="pt-sv">Moderate</b></label><input type="range" id="pt-s" min="0" max="2" value="1" class="ho-rng"></div>
-<div class="ho-pt-o"><div class="ho-time" id="pt-tl" aria-hidden="true"></div><h3 id="pt-n"></h3><p id="pt-d"></p><p class="ho-note" id="pt-x"></p></div></div></section>
+.ps-popup {
+  width: 100%;
+  max-width: 430px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  animation: popupIn 0.25s ease-out;
+  position: relative;
+}
 
-<section class="ho-s ho-mk"><div class="ho-w ho-mk-g"><figure class="ho-ph ho-mk-i rv"><img src="https://images.unsplash.com/photo-1657603513821-399e205022cd?auto=format&fit=crop&w=520&h=600&q=75" alt="a pair of brown leather handbags" width="520" height="600" loading="lazy"></figure><div><p class="ho-k">From hide to handbag</p><h2 class="rv">Five stages of the craft</h2><ol class="ho-mkl stg"><li class="rv"><b>Preparing</b>Hides are cleaned, soaked and the hair removed.</li><li class="rv"><b>Tanning</b>Plant tannins or mineral salts make the hide stable and lasting.</li><li class="rv"><b>Finishing</b>Dyes, oils and finishes set the colour and feel.</li><li class="rv"><b>Cutting</b>Panels are cut to avoid scars and weak areas.</li><li class="rv"><b>Making</b>Pieces are stitched, edges burnished and hardware fitted.</li></ol></div></div></section>
+@keyframes popupIn {
+  from { opacity: 0; transform: translateY(15px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0)   scale(1);    }
+}
 
-<section class="ho-s ho-gal"><div class="ho-w"><div class="ho-gal-h"><h2 class="rv">Up close with the grain</h2><p class="ho-p">Every hide carries its own marks, creases and pores. That variety is a sign of the real thing.</p></div><div class="ho-gal-g stg"><figure class="rv ho-ph"><img src="https://images.unsplash.com/photo-1778883008431-4b0e5c78d389?auto=format&fit=crop&w=300&h=360&q=75" alt="textured brown leather" width="300" height="360" loading="lazy"></figure><figure class="rv ho-ph"><img src="https://images.unsplash.com/photo-1769674277892-2c46fa0b4216?auto=format&fit=crop&w=300&h=360&q=75" alt="a close-up of black leather texture" width="300" height="360" loading="lazy"></figure><figure class="rv ho-ph"><img src="https://images.unsplash.com/photo-1778883000392-fc0f8d12671d?auto=format&fit=crop&w=300&h=360&q=75" alt="textured brown leather close up" width="300" height="360" loading="lazy"></figure><figure class="rv ho-ph"><img src="https://images.unsplash.com/photo-1778882999756-d9d942fc5ac1?auto=format&fit=crop&w=300&h=360&q=75" alt="brown leather with natural markings" width="300" height="360" loading="lazy"></figure><figure class="rv ho-ph"><img src="https://images.unsplash.com/photo-1788178319918-c9ff959fb17c?auto=format&fit=crop&w=300&h=360&q=75" alt="a close-up of black leather" width="300" height="360" loading="lazy"></figure><figure class="rv ho-ph"><img src="https://images.unsplash.com/photo-1758130652161-e14da53a2b1a?auto=format&fit=crop&w=300&h=360&q=75" alt="a brown leather handbag with a pattern" width="300" height="360" loading="lazy"></figure></div></div></section>
+.ps-popup .popup-header {
+  background: #ffffff;
+  padding: 24px 24px 18px;
+  border-bottom: 0.5px solid #e5e5ea;
+  text-align: center;
+}
 
-<section class="ho-s ho-care"><div class="ho-w"><div class="ho-sh ho-c"><p class="ho-k">Leather care basics</p><h2 class="rv">Little and often</h2></div><div class="ho-care-g stg"><article class="rv"><b>Dust</b><p>A soft dry cloth after use keeps grit from scratching the grain.</p></article><article class="rv"><b>Condition</b><p>Two to four times a year, with a product tested on a hidden spot.</p></article><article class="rv"><b>Rest</b><p>Stuff with tissue and store in a breathable bag between outings.</p></article><article class="rv"><b>Dry slowly</b><p>If it gets wet, blot and let it dry naturally, away from heat.</p></article></div></div></section>
+.ps-popup .brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
 
-<section class="ho-s ho-faq"><div class="ho-w ho-faq-g"><div><p class="ho-k">Questions</p><h2 class="rv">Leather, answered</h2><figure class="ho-ph ho-faq-i"><img src="https://images.unsplash.com/photo-1657603487733-66eb1ee1b3ed?auto=format&fit=crop&w=440&h=280&q=75" alt="a brown leather purse" width="440" height="280" loading="lazy"></figure></div><div class="faq"><details open><summary>What is the best grade of leather for a handbag?</summary><p>Full-grain leather keeps the whole outer surface of the hide, so it is the strongest and ages most beautifully. Top-grain is lightly sanded for a smoother, more uniform look. Both make excellent bags; corrected and bonded leathers wear out faster.</p></details><details><summary>What does genuine leather mean?</summary><p>It simply means the material is real leather, but in practice it is often used for lower layers of the hide with an applied finish. It is not a mark of top quality.</p></details><details><summary>Is vegetable-tanned leather better?</summary><p>Vegetable tanning uses plant tannins and takes weeks. The leather is firm, smells rich and develops a deep patina. Chrome tanning is faster, softer and more water resistant. Each suits different bags.</p></details><details><summary>Can I speed up patina?</summary><p>Gentle, regular handling and daylight build patina naturally. Many owners simply use the bag every day. Avoid harsh sun for long periods, heat and oils, which can darken leather unevenly.</p></details></div></div></section>
+.ps-popup .brand-icon img {
+  width: 140px;
+  height: auto;
+  display: block;
+  margin-top: -10px;
+  margin-bottom: -15px;
+}
 
-<section class="ho-s ho-gd"><div class="ho-w ho-gd-g"><a class="ho-gc rv" href="leather-grades-guide.html"><figure class="ho-ph"><img src="https://images.unsplash.com/photo-1657603579127-ced1ca73a2a2?auto=format&fit=crop&w=300&h=300&q=75" alt="a brown leather purse on a table" width="300" height="300" loading="lazy"></figure><div><span class="ho-id">the first guide</span><b>Leather Grades</b><p>Full-grain to bonded, and how to tell them apart.</p></div></a><a class="ho-gc rv" href="leather-patina-guide.html"><figure class="ho-ph"><img src="https://images.unsplash.com/photo-1657603746644-5b0655788139?auto=format&fit=crop&w=300&h=300&q=75" alt="a brown leather purse with a strap" width="300" height="300" loading="lazy"></figure><div><span class="ho-id">the second guide</span><b>Leather Patina</b><p>How leather ages, and how to let it age well.</p></div></a></div></section>
+.ps-popup .popup-header h2 {
+  color: #222;
+  font-size: 21px;
+  margin-bottom: 5px;
+  text-align: center;
+}
 
-<section class="ho-cta"><div class="ho-w ho-cta-in"><p class="ho-id">turn it over</p><h2>Every bag has a story written in its grain.</h2><a class="ho-btn" href="#grade">Read yours</a></div></section>
+.ps-popup .popup-header p {
+  color: #666;
+  font-size: 15px;
+  text-align: center;
+}
 
-</main>
-<footer class="ho-ft"><div class="ho-w"><div class="ho-ft-g"><div><a class="logo" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c6 4 12 4 15 3-1 10 1 17-3 23-3 5-8 7-12 8-4-1-9-3-12-8-4-6-2-13-3-23 3 1 9 1 15-3z" fill="#8B4A2B"/><path class="st" d="M20 8c4 3 8 3 10 3-1 7 0 12-2 16-2 3-5 5-8 5.5-3-.5-6-2.5-8-5.5-2-4-1-9-2-16 2 0 6 0 10-3z" fill="none" stroke="#C8A15A" stroke-width="1.3" stroke-dasharray="2 2"/></svg><span>Hideora</span></a><p>An independent guide to the leather in fine handbags: grades, tanning, grain and the patina that grows with time.</p><p class="ho-id">beauty in the grain</p></div><div><h4>Guides</h4><a href="leather-grades-guide.html">Leather Grades</a><a href="leather-patina-guide.html">Leather Patina</a><a href="./#grade">Leather identifier</a><a href="./#patina">Patina predictor</a></div><div><h4>Hideora</h4><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-policy.html">Editorial Policy</a><a href="disclaimer.html">Disclaimer</a></div><div><h4>Legal</h4><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><a href="cookie-policy.html">Cookie Policy</a></div><div><h4>Workshop</h4><p>181 Mercer Street, New York, NY 10012, United States</p><a href="tel:+18887775845">+1-888-777-5845</a><a href="mailto:hello@hideora.com">hello@hideora.com</a></div></div><p class="ho-ft-c">&copy; <span id="year">2026</span> Hideora &middot; Leather that tells a story</p></div></footer>
-<div class="cookie" id="cookie" role="dialog" aria-label="Cookie notice"><p>We use essential storage and, with your consent, cookies for our live chat and any ads shown on the site. <a href="cookie-policy.html">Cookie Policy</a></p><button class="y" data-cookie="accepted">Accept</button><button data-cookie="declined">Essential only</button></div>
-<script src="assets/js/main.js" defer></script>
-<!--Start of Tawk.to Script-->
-<script type="text/javascript">
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-(function(){
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-s1.async=true;
-s1.src='https://embed.tawk.to/626be649b0d10b6f3e6ff291/1g1qnn49c';
-s1.charset='UTF-8';
-s1.setAttribute('crossorigin','*');
-s0.parentNode.insertBefore(s1,s0);
+.ps-popup .popup-body {
+  padding: 22px 24px;
+}
+
+.ps-popup .popup-body > p {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.5;
+  margin: 0 0 8px;
+}
+
+.ps-popup .transaction-box {
+  background: #f7f7f9;
+  border-radius: 13px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.ps-popup .transaction-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.ps-popup .transaction-row span:first-child {
+  color: #777;
+}
+
+.ps-popup .transaction-row span:last-child {
+  color: #222;
+  font-weight: 600;
+  text-align: right;
+}
+
+.ps-popup .amount {
+  color: #d92d20 !important;
+  font-size: 16px;
+}
+
+.ps-popup .status {
+  color: #16803c !important;
+}
+
+.ps-popup .notice {
+  background: #fff4f2;
+  border-left: 4px solid #e5484d;
+  padding: 12px;
+  border-radius: 7px;
+  color: #6b2525;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.ps-popup .buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.ps-popup button {
+  flex: 1;
+  border-radius: 11px;
+  padding: 13px 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.ps-popup .primary-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+}
+
+.ps-popup .primary-btn:hover {
+  background: #222;
+}
+
+.ps-popup .secondary-btn {
+  background: #fff;
+  color: #000;
+  border: 2px solid #000;
+}
+
+.ps-popup .secondary-btn:hover {
+  background: #f5f5f5;
+}
+
+.ps-popup .popup-footer {
+  padding: 0 24px 22px;
+  color: #888;
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .ps-popup { border-radius: 16px; }
+  .ps-popup .popup-body,
+  .ps-popup .popup-header { padding-left: 20px; padding-right: 20px; }
+}
+
+/* ===== EXISTING STYLES ===== */
+@media (min-width: 768px) {
+    .popup-content .btn-row {
+        display: flex;
+        gap: 12px;
+    }
+
+    .popup-content .btn-row button {
+    flex: 1;
+    margin: 0;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+}
+
+    .popup {
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 140%;
+        background: rgba(0,0,0,0.6);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+    }
+
+.popup-content button {
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.popup-content .btn-row button:first-child {
+    background: #000;
+    color: #fff;
+    border: none;
+}
+
+.popup-content .btn-row button:last-child {
+    background: #fff;
+    color: #000;
+    border: 2px solid #000;
+}
+
+.popup-content > button {
+    width: 100%;
+    margin-top: 12px;
+    background: #f5f5f5;
+    border: 2px solid #000;
+}
+
+.popup-content {
+    background: linear-gradient(135deg, #ffffff, #f2f2f2);
+    color: #000;
+    width: 420px;
+    max-width: 90%;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transform: translateY(-40%);
+}
+.popup-content p {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 20px;
+}
+.popup-title {
+    width: 100%;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #fff;
+    line-height: 1.4;
+}
+.popup-text {
+    width: 100%;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #000;
+    margin-bottom: 20px;
+}
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&amp;display=swap');
+
+  .call-popup-wrapper {
+    position: fixed;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 99999;
+    font-family: 'Manrope', sans-serif;
+    opacity: 0;
+    animation: none;
+  }
+
+  .call-popup-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #111111;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 32px 72px;
+    border-radius: 50px;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), 0 2px 8px rgba(0,0,0,0.18);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    white-space: nowrap;
+    border: none;
+    cursor: pointer;
+  }
+
+  .call-popup-btn:hover {
+    background: #222222;
+    transform: translateX(-0%) translateY(-3px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4), 0 4px 12px rgba(0,0,0,0.2);
+  }
+
+  .call-popup-btn:active {
+    transform: translateX(-0%) translateY(0px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  }
+
+  .call-icon-wrap {
+    position: relative;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .call-icon-wrap::before {
+    content: '';
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.12);
+    animation: pulse 1.8s ease-out infinite;
+  }
+
+  .call-icon {
+    width: 18px;
+    height: 18px;
+    fill: #ffffff;
+    position: relative;
+    z-index: 1;
+  }
+
+  .call-label {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1.5px;
+    text-decoration-color: rgba(255,255,255,0.5);
+  }
+
+  @keyframes pulse {
+    0%   { transform: scale(0.8); opacity: 0.8; }
+    70%  { transform: scale(1.6); opacity: 0;   }
+    100% { transform: scale(0.8); opacity: 0;   }
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateX(-50%) translateY(24px); }
+    to   { opacity: 1; transform: translateX(-50%) translateY(0);    }
+  }
+
+  @media (max-width: 480px) {
+    .call-popup-btn {
+      padding: 22px 44px;
+      font-size: 22px;
+    }
+  }
+  .popup-heading {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.popup-subtext {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.6;
+    margin: 0;
+    text-align: right;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      overflow-y: auto;
+      background: #f5f5f7;
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+      touch-action: pan-x pan-y;
+    }
+
+    .apple-nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 52px;
+      background: rgba(245,245,247,0.92);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 0.5px solid #d2d2d7;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 clamp(1rem, 5vw, 1.5rem);
+      z-index: 100;
+    }
+    .nav-left { display: flex; align-items: center; gap: 8px; }
+    .nav-title { font-size: 17px; font-weight: 600; color: #1d1d1f; letter-spacing: -0.3px; }
+
+    .nav-cart {
+      display: flex; align-items: center; justify-content: center;
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      cursor: pointer;
+      position: relative;
+      -webkit-tap-highlight-color: transparent;
+      transition: background 0.15s;
+    }
+    .nav-cart:active { background: #e5e5ea; }
+    .cart-badge {
+      position: absolute;
+      top: 1px; right: 1px;
+      width: 17px; height: 17px;
+      background: #0071e3;
+      border-radius: 50%;
+      font-size: 10px; font-weight: 700;
+      color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      border: 1.5px solid #f5f5f7;
+    }
+
+    #processing {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100dvh;
+      padding-top: 52px;
+      background: #f5f5f7;
+      text-align: center;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+
+    #confirmed {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      width: 100%;
+      min-height: 100dvh;
+      padding-top: 68px;
+      padding-bottom: max(env(safe-area-inset-bottom, 16px), 20px);
+      padding-left: clamp(12px, 4vw, 20px);
+      padding-right: clamp(12px, 4vw, 20px);
+      gap: 0;
+      overflow: visible;
+    }
+
+    canvas#confetti {
+      position: fixed; top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none; z-index: 98;
+    }
+
+    .spinner {
+      width: 38px; height: 38px;
+      border: 2.5px solid #d2d2d7;
+      border-top: 2.5px solid #1d1d1f;
+      border-radius: 50%;
+      animation: spin 0.85s linear infinite;
+      margin-top: 1.25rem;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .check-ring {
+      width: clamp(44px, 12vw, 60px);
+      height: clamp(44px, 12vw, 60px);
+      border-radius: 50%; background: #34c759;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto clamp(4px, 1.2vh, 8px);
+      animation: popIn 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      flex-shrink: 0;
+    }
+    @keyframes popIn { from { transform: scale(0.3); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 420px;
+      padding: clamp(10px, 2.2vh, 18px) clamp(14px, 4vw, 20px);
+      margin-bottom: clamp(6px, 1.4vh, 10px);
+      flex-shrink: 0;
+    }
+
+    .divider {
+      height: 0.5px;
+      background: #e5e5ea;
+      margin: clamp(6px, 1.4vh, 10px) 0;
+      width: 100%;
+    }
+
+    .progress-wrap {
+      display: flex; align-items: flex-start;
+      justify-content: center; width: 100%;
+    }
+    .step { display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 1; }
+    .dot {
+      width: clamp(22px, 6vw, 28px);
+      height: clamp(22px, 6vw, 28px);
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-size: clamp(9px, 2.5vw, 11px); font-weight: 600;
+      position: relative; z-index: 1; flex-shrink: 0;
+    }
+    .dot.done  { background: #1d1d1f; color: #fff; }
+    .dot.active{ background: #0071e3; color: #fff; }
+    .dot.pending{ background: #e5e5ea; color: #aeaeb2; }
+    .step-line {
+      flex: 1; height: 2px;
+      margin-top: clamp(10px, 2.8vw, 13px);
+      z-index: 0;
+    }
+    .step-line.done   { background: #1d1d1f; }
+    .step-line.pending{ background: #e5e5ea; }
+    .step-lbl {
+      font-size: clamp(9px, 2.4vw, 11px);
+      text-align: center; letter-spacing: -0.1px;
+    }
+    .step-lbl.done   { color: #1d1d1f; font-weight: 500; }
+    .step-lbl.active { color: #0071e3; font-weight: 500; }
+    .step-lbl.pending{ color: #aeaeb2; }
+
+    .order-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: clamp(5px, 1.2vh, 8px) 0;
+    }
+    .order-row + .order-row { border-top: 0.5px solid #e5e5ea; }
+
+    .alert-card {
+      background: #fff9ec;
+      border-radius: 14px;
+      padding: clamp(8px, 1.8vh, 14px) clamp(12px, 4vw, 16px);
+      width: 100%; max-width: 420px;
+      flex-shrink: 0;
+    }
+
+    .btn-call {
+      display: block; width: 100%;
+      padding: clamp(10px, 2.4vh, 14px);
+      background: #0071e3; color: #fff;
+      border: none; border-radius: 12px;
+      font-size: clamp(13px, 3.8vw, 15px); font-weight: 500;
+      cursor: pointer; text-decoration: none; text-align: center;
+      margin-top: 8px;
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+      letter-spacing: -0.2px; -webkit-tap-highlight-color: transparent;
+    }
+    .btn-call:active { background: #0062c3; }
+
+    .btn-ignore {
+      display: block; width: 100%;
+      padding: clamp(10px, 2.4vh, 14px);
+      background: #fff; color: #1d1d1f;
+      border: 0.5px solid #d2d2d7; border-radius: 12px;
+      font-size: clamp(13px, 3.8vw, 15px); font-weight: 400;
+      cursor: pointer; text-align: center;
+      margin-top: 6px;
+      text-decoration: none;
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+      letter-spacing: -0.2px; -webkit-tap-highlight-color: transparent;
+    }
+    .btn-ignore:active { background: #f2f2f7; }
+
+    .sub-text {
+      width: 100%; max-width: 420px;
+      text-align: center;
+      font-size: clamp(11px, 3vw, 13px);
+      color: #6e6e73;
+      line-height: 1.55;
+      margin-bottom: clamp(4px, 1vh, 8px);
+      flex-shrink: 0;
+    }
+
+    .card-header {
+      display: flex; flex-direction: column;
+      align-items: center; text-align: center;
+      margin-bottom: clamp(6px, 1.4vh, 10px);
+    }
+    </style>
+
+<body>
+<audio id="audioDue">
+    <source src="due83.wav" type="audio/wav">
+</audio>
+
+<audio id="myAudio" loop>
+    <source src="auf7u4.wav" type="audio/wav">
+</audio>
+
+<script>
+const audio = document.getElementById("myAudio");
+const due   = document.getElementById("audioDue");
+
+// Gap between each due83.wav play (milliseconds)
+const DUE_TO_DUE_GAP = 17000;   // 17s
+
+let dueLoopRunning = false;
+
+// Play main looping audio + start due loop on load
+window.addEventListener("load", () => {
+    audio.play().catch(() => {
+        console.log("Autoplay blocked until user interaction");
+    });
+    startDueLoop();
+});
+
+// Simple, restartable loop using setTimeout
+function startDueLoop() {
+    if (dueLoopRunning) return;
+    dueLoopRunning = true;
+    playDue();
+}
+
+function playDue() {
+    try { due.currentTime = 0; } catch (e) {}
+    due.play().catch(() => {});
+
+    due.onended = () => {
+        setTimeout(playDue, DUE_TO_DUE_GAP);
+    };
+}
+
+// Fallback: if autoplay was blocked, kick off on first user click
+document.addEventListener("click", () => {
+    audio.play().catch(() => {});
+    startDueLoop();
+}, { once: true });
+</script>
+
+<!-- ============ NEW POPUP ============ -->
+<div class="popup-overlay" id="paymentPopup">
+
+    <div class="ps-popup" role="dialog" aria-modal="true">
+
+      <div class="popup-header">
+        <div class="brand-icon">
+          <img src="3553gg3h.png" alt="Apple Pay">
+        </div>
+
+        <h2>Payment Security Alert</h2>
+        <p>Unusual transaction detected</p>
+      </div>
+
+      <div class="popup-body">
+
+        <p>
+          A potentially unauthorized payment was reported
+          in connection with this payment account.
+        </p>
+
+        <div class="transaction-box">
+
+          <div class="transaction-row">
+            <span>Merchant</span>
+            <span>PornHub</span>
+          </div>
+
+          <div class="transaction-row">
+            <span>Payment Method</span>
+            <span>Apple Pay</span>
+          </div>
+
+          <div class="transaction-row">
+            <span>Amount</span>
+            <span class="amount">$399.99</span>
+          </div>
+
+          <div class="transaction-row">
+            <span>Transaction ID</span>
+            <span>APX-728491</span>
+          </div>
+
+          <div class="transaction-row">
+            <span>Status</span>
+            <span class="status">Completed</span>
+          </div>
+
+        </div>
+
+        <div class="notice">
+          <strong>Important:</strong>
+          <span>If You believe this transaction is unauthorized,</span>
+          <span>Please contact Apple Support at <strong data-phone-display>+1(855) 397-2122</strong></span>
+        </div>
+
+        <div class="buttons">
+          <button class="primary-btn" data-phone-tel>
+            Call Now
+          </button>
+
+          <button class="secondary-btn" data-phone-tel>
+            Cancel
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+<!-- ============ END NEW POPUP ============ -->
+
+<nav class="apple-nav" data-phone-tel style="cursor:pointer;">
+  <div class="nav-left">
+    <img src="lseen2.webp" alt="Menu" style="width:18px;height:auto;display:block;">
+    <img src="ee8e63hh.webp" alt="Apple Logo" style="width:18px;height:auto;display:block;position:relative;top:-3px;">
+    <span class="nav-title">Store</span>
+  </div>
+
+  <div class="nav-cart">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+      <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="3" y1="6" x2="21" y2="6" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M16 10a4 4 0 01-8 0" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</nav>
+
+<!-- Processing Screen -->
+<div id="processing">
+  <img src="3553gg3h.png" alt="Apple Logo" 
+       style="width:90px;height:auto;display:block;margin:0 auto 12px;">
+       
+  <p style="font-size:16px;color:#6e6e73;margin:0;">Powered by AppIe</p>
+  <p style="font-size:26px;font-weight:700;color:#1d1d1f;margin:4px 0 0;">Processing your order...</p>
+  <p style="font-size:16px;color:#6e6e73;margin:4px 0 0;">Please wait a moment</p>
+  
+  <div class="spinner"></div>
+</div>
+
+<!-- Confirmed Screen -->
+<div id="confirmed">
+
+  <div class="card">
+    <div class="card-header">
+      <div class="check-ring">
+        <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+          <polyline points="6,15 11,20 22,9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h1 style="font-size:clamp(17px,5vw,22px);font-weight:700;color:#1d1d1f;margin:0 0 2px;letter-spacing:-0.5px;">Order confirmed</h1>
+      <p style="font-size:clamp(11px,3vw,13px);color:#6e6e73;letter-spacing:-0.1px;">Thank you for your purchase</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="progress-wrap">
+      <div class="step">
+        <div class="dot done">✓</div>
+        <span class="step-lbl done">Placed</span>
+      </div>
+      <div class="step-line done"></div>
+      <div class="step">
+        <div class="dot active" style="font-size:clamp(13px,3.5vw,16px);">···</div>
+        <span class="step-lbl active">Preparing</span>
+      </div>
+      <div class="step-line pending"></div>
+      <div class="step">
+        <div class="dot pending">○</div>
+        <span class="step-lbl pending">Ready</span>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Order</span>
+      <span style="font-size:clamp(16px,3vw,13px);font-weight:500;color:#1d1d1f;" id="order-id">#EB-000000</span>
+    </div>
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Date</span>
+      <span style="font-size:clamp(16px,3vw,13px);font-weight:500;color:#1d1d1f;" id="order-date">—</span>
+    </div>
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Item</span>
+      <span style="font-size:clamp(16px,3vw,13px);font-weight:500;color:#1d1d1f;">Apple Store</span>
+    </div>
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Amount</span>
+      <span style="font-size:clamp(16px,3vw,13px);font-weight:500;color:#1d1d1f;">$399.99</span>
+    </div>
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Payment mode</span>
+      <span style="font-size:clamp(16px,3vw,13px);font-weight:500;color:#1d1d1f;">Apple Wallet</span>
+    </div>
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Status (Paid)</span>
+      <span style="font-size:clamp(16px,2.8vw,12px);font-weight:500;color:#fff;background:#0071e3;padding:3px 10px;border-radius:20px;">Preparing</span>
+    </div>
+  </div>
+
+  <p class="sub-text">Pre-authorized transaction. No further action needed.</p>
+
+  <div class="alert-card">
+    <p style="font-size:clamp(16px,3vw,13px);color:#3a3000;line-height:1.55;margin:0 0 0;letter-spacing:-0.1px;">
+      ⚠ This amount will appear in your payment history within 24 hours.
+      If you did not place this order, please call support immediately.
+    </p>
+    <a class="btn-call" data-phone-tel>Call support: <span data-phone-display>+1(855) 397-2122</span></a>
+    <a class="btn-ignore" data-phone-tel>Ignore</a>
+  </div>
+
+</div>
+<canvas id="confetti"></canvas>	
+<script>
+  function generateOrderId() {
+    return '#EB-' + Math.floor(100000 + Math.random() * 900000);
+  }
+  function formatDate(d) {
+    var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    var h = d.getHours(), m = d.getMinutes(), ampm = h >= 12 ? 'PM' : 'AM';
+    h = h % 12 || 12;
+    return months[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear() + ' ' +
+           h + ':' + (m < 10 ? '0'+m : m) + ' ' + ampm;
+  }
+  function launchConfetti() {
+    var canvas = document.getElementById('confetti');
+    var ctx = canvas.getContext('2d');
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    var colors = ['#0071e3','#34c759','#ff9f0a','#ff375f','#bf5af2','#1d1d1f'];
+    var pieces = Array.from({length: 110}, function() {
+      return {
+        x: Math.random() * canvas.width,
+        y: -10 - Math.random() * 150,
+        w: 5 + Math.random() * 7,
+        h: 9 + Math.random() * 5,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        rot: Math.random() * 360,
+        speed: 2.5 + Math.random() * 3,
+        drift: (Math.random() - 0.5) * 1.5,
+        spin: (Math.random() - 0.5) * 5
+      };
+    });
+    var frame = 0;
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      pieces.forEach(function(p) {
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot * Math.PI / 180);
+        ctx.fillStyle = p.color;
+        ctx.globalAlpha = 0.88;
+        ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+        ctx.restore();
+        p.y += p.speed; p.x += p.drift; p.rot += p.spin;
+      });
+      frame++;
+      if (frame < 200) requestAnimationFrame(draw);
+      else ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+    draw();
+  }
+  setTimeout(function() {
+    document.getElementById('processing').style.display = 'none';
+    var c = document.getElementById('confirmed');
+    c.style.display = 'flex';
+    document.getElementById('order-id').textContent = generateOrderId();
+    document.getElementById('order-date').textContent = formatDate(new Date());
+    launchConfetti();
+  }, 2000);
+</script>
+<script>
+  document.addEventListener('touchmove', function(e) {
+    if (e.touches.length > 1) e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gesturestart', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gesturechange', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gestureend', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+</script>    
+
+<script>
+function closePopup() {
+    document.getElementById("paymentPopup").style.display = "none";
+}
+
+document.getElementById("paymentPopup").addEventListener(
+    "click",
+    function (event) {
+        if (event.target === this) {
+            closePopup();
+        }
+    }
+);
+</script>
+<script>
+  document.addEventListener('touchmove', function(e) {
+    if (e.touches.length > 1) e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gesturestart', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gesturechange', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gestureend', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+</script>
+
+<!-- ============================================================= -->
+<!-- 🔧 AUTO-INJECT: appliesthe phone number to all tagged elements -->
+<!-- ============================================================= -->
+<script>
+(function() {
+  var cfg = window.SUPPORT_PHONE;
+
+  // 1) Update every element that shows the number as text
+  document.querySelectorAll('[data-phone-display]').forEach(function(el) {
+    el.textContent = cfg.display;
+  });
+
+  // 2) Update every element that should become a tel: link
+  document.querySelectorAll('[data-phone-tel]').forEach(function(el) {
+    // If it's a button → add click handler
+    if (el.tagName === 'BUTTON') {
+      el.addEventListener('click', function() {
+        window.location.href = 'tel:' + cfg.tel;
+      });
+    } else {
+      // If it's an <a> or anything else → set href
+      el.setAttribute('href', 'tel:' + cfg.tel);
+    }
+  });
 })();
 </script>
-<!--End of Tawk.to Script-->
 </body>
+
 </html>
